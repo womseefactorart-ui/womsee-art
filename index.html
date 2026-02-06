@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>妳生工作室 WOMSEE ART FACTORY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* 基礎設定 */
+    body {
+      margin: 0;
+      font-family: "Noto Serif TC", serif;
+      background-color: #f6f1eb;
+      color: #3b2f2f;
+      line-height: 1.8;
+    }
+
+    /* 導覽列 */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: #ede4d8;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #3b2f2f;
+      font-weight: 600;
+    }
+
+    /* 主視覺區 */
+    .hero {
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 64px;
+      margin: 0;
+    }
+
+    .slogan {
+      font-size: 18px;
+      max-width: 600px;
+      margin-top: 20px;
+    }
+
+    /* 區塊通用設定 */
+    .section {
+      padding: 80px 20%;
+    }
+
+    .section h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid #3b2f2f;
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+
+    .bg-light {
+      background-color: #efe7dc;
+    }
+
+    /* 創辦人區塊 */
+    .founders {
+      margin-top: 50px;
+    }
+
+    .founder {
+      margin-bottom: 40px;
+    }
+
+    .founder h4 {
+      margin-bottom: 8px;
+      font-size: 20px;
+      color: #5d4a4a;
+    }
+
+    /* 影片網格佈局 */
+    .video-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* 電腦版並排 */
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .video-item {
+      width: 100%;
+    }
+
+    .video-item video {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      background-color: #000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .video-caption {
+      font-size: 14px;
+      color: #5d4a4a;
+      margin-top: 12px;
+      text-align: left;
+    }
+
+    /* 頁尾 */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #ede4d8;
+      font-size: 14px;
+    }
+
+    /* 響應式設計 */
+    @media (max-width: 768px) {
+      .section {
+        padding: 60px 10%;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+      }
+      
+      .video-grid {
+        grid-template-columns: 1fr; /* 手機版改為單欄 */
+      }
+
+      .navbar {
+        padding: 15px 20px;
+        flex-direction: column;
+      }
+      
+      .navbar a {
+        margin: 5px 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">妳生 WOMSEE</div>
+  <nav>
+    <a href="#about">關於</a>
+    <a href="#exhibition">展覽</a>
+    <a href="#performance">表演</a>
+    <a href="#contact">聯絡</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>妳生</h1>
+  <p class="slogan">
+    從土地、身體與記憶出發的策展與表演藝術工廠
+  </p>
+</section>
+
+<section id="about" class="section">
+  <h2>關於妳生</h2>
+
+  <p>
+    「妳生」是一個從土地、身體與記憶出發的策展與展售平台。
+    它誕生於台東，誕生於一個女人決定回到自己的土地，
+    重新學會呼吸與創造的時刻。
+  </p>
+
+  <p>
+    妳生關注女性作為創作的主體，特別是長期被忽略的原住民族女性。
+    透過策展、表演藝術與行為創作，讓身體經驗、勞動與文化記憶
+    被理解、被珍惜，並轉化為可持續的創作與經濟實踐。
+  </p>
+
+  <div class="founders">
+    <h3>創辦人</h3>
+
+    <div class="founder">
+      <h4>ZULU</h4>
+      <p>
+        藝術行政、策展執行與創作者。
+        長期關注表演藝術、身體實踐與文化工作現場，
+        負責妳生的行政、前台與創作統籌。
+      </p>
+    </div>
+
+    <div class="founder">
+      <h4>Lamlo afan</h4>
+      <p>
+        策展人與創作者。
+        以實際策展經驗為基礎，關注展覽敘事、創作結構與女性視角，
+        負責妳生的策展發想、規劃與創作。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="exhibition" class="section bg-light">
+  <h2>展覽</h2>
+  <p>
+    妳生以策展為行動，讓作品成為故事、成為關係，
+    展覽同時是創作、對話與文化延續的場域。
+  </p>
+</section>
+
+<section id="performance" class="section">
+  <h2>表演與行為藝術</h2>
+  <p>
+    以身體作為語言，透過行為、時間與觀看，
+    回應土地、記憶與女性經驗。
+  </p>
+
+  <div class="video-grid">
+    <div class="video-item">
+      <video controls>
+        <source src="切木頭01.mp4" type="video/mp4">
+        您的瀏覽器不支援播放此影片。
+      </video>
+      <p class="video-caption">紀錄 01：勞動過程</p>
+    </div>
+
+    <div class="video-item">
+      <video controls>
+        <source src="切木頭02.mp4" type="video/mp4">
+        您的瀏覽器不支援播放此影片。
+      </video>
+      <p class="video-caption">紀錄 02：材質對話</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section bg-light">
+  <h2>聯絡合作</h2>
+  <p>Email：womsee.art@gmail.com</p>
+  <p>Instagram：@womsee.art</p>
+  <p>台東｜Taiwan</p>
+</section>
+
+<footer>
+  <p>© WOMSEE ART FACTORY</p>
+</footer>
+
+</body>
+</html>
